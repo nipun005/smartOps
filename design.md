@@ -436,5 +436,3 @@ class ErrorResponse(BaseModel):
 ### Property 3: Empty Content Rejection
 
 *For any* string composed entirely of whitespace or empty content, the system should reject it during validation and not proceed with processing.
-
-**Valida
